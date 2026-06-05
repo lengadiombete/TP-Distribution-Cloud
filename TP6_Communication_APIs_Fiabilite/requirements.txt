@@ -1,0 +1,2 @@
+# Aucun package externe obligatoire : le TP utilise la bibliothèque standard Python.
+# Optionnel pour tests avancés : requests

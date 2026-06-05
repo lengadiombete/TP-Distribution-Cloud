@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+message Document {
+  int32 id = 1;
+  string title = 2;
+  string author = 3;
+  repeated string tags = 4;
+  string classification = 5;
+  string priority = 6; // champ ajouté en v2, optionnel en proto3
+}
