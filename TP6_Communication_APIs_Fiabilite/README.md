@@ -79,14 +79,7 @@ python demo_scenarios.py
 | Documents | GET | `/api/v1/documents/{id}` | Recuperer un document |
 | Search | GET | `/api/v1/search?q=...` | Rechercher un document |
 
-## Captures d'ecran
-Ajoute ici les captures après execution :
 
-```md
-![Serveur lance](screenshots/serveur_lance.png)
-![Client retry](screenshots/client_retry.png)
-![Circuit breaker](screenshots/circuit_breaker.png)
-```
 
 ## Auteur
 Michael LENGADIO MBETE  
